@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "email": "22f3000162@ds.study.iitm.ac.in",
+    "version": "6fc88580"
+  },
+  "products": [
+    {
+      "id": "prod-6fc88580-001",
+      "name": "Item 1",
+      "category": "sports",
+      "price": 73.45,
+      "stock": 15,
+      "rating": 2
+    },
+    {
+      "id": "prod-6fc88580-002",
+      "name": "Item 2",
+      "category": "clothing",
+      "price": 96.9,
+      "stock": 20,
+      "rating": 3
+    },
+    {
+      "id": "prod-6fc88580-003",
+      "name": "Item 3",
+      "category": "home",
+      "price": 492.03,
+      "stock": 26,
+      "rating": 4
+    },
+    {
+      "id": "prod-6fc88580-004",
+      "name": "Item 4",
+      "category": "electronics",
+      "price": 143.8,
+      "stock": 30,
+      "rating": 5
+    },
+    {
+      "id": "prod-6fc88580-005",
+      "name": "Item 5",
+      "category": "books",
+      "price": 167.25,
+      "stock": 35,
+      "rating": 1
+    },
+    {
+      "id": "prod-6fc88580-006",
+      "name": "Item 6",
+      "category": "sports",
+      "price": 190.7,
+      "stock": 40,
+      "rating": 2
+    },
+    {
+      "id": "prod-6fc88580-007",
+      "name": "Item 7",
+      "category": "clothing",
+      "price": 214.15,
+      "stock": 45,
+      "rating": 3
+    },
+    {
+      "id": "prod-6fc88580-008",
+      "name": "Item 8",
+      "category": "home",
+      "price": 46.0,
+      "stock": 1,
+      "rating": 4
+    },
+    {
+      "id": "prod-6fc88580-009",
+      "name": "Item 9",
+      "category": "electronics",
+      "price": 261.05,
+      "stock": 55,
+      "rating": 5
+    },
+    {
+      "id": "prod-6fc88580-010",
+      "name": "Item 10",
+      "category": "books",
+      "price": 284.5,
+      "stock": 60,
+      "rating": 1
+    },
+    {
+      "id": "prod-6fc88580-011",
+      "name": "Item 11",
+      "category": "sports",
+      "price": 307.95,
+      "stock": 65,
+      "rating": 2
+    },
+    {
+      "id": "prod-6fc88580-012",
+      "name": "Item 12",
+      "category": "clothing",
+      "price": 331.4,
+      "stock": 70,
+      "rating": 3
+    },
+    {
+      "id": "prod-6fc88580-013",
+      "name": "Item 13",
+      "category": "home",
+      "price": 354.85,
+      "stock": 75,
+      "rating": 4
+    },
+    {
+      "id": "prod-6fc88580-014",
+      "name": "Item 14",
+      "category": "electronics",
+      "price": 378.3,
+      "stock": 80,
+      "rating": 5
+    },
+    {
+      "id": "prod-6fc88580-015",
+      "name": "Item 15",
+      "category": "books",
+      "price": 401.75,
+      "stock": 85,
+      "rating": 1
+    },
+    {
+      "id": "prod-6fc88580-016",
+      "name": "Item 16",
+      "category": "sports",
+      "price": 425.2,
+      "stock": 90,
+      "rating": 2
+    },
+    {
+      "id": "prod-6fc88580-017",
+      "name": "Item 17",
+      "category": "clothing",
+      "price": 448.65,
+      "stock": 95,
+      "rating": 3
+    },
+    {
+      "id": "prod-6fc88580-018",
+      "name": "Item 18",
+      "category": "home",
+      "price": 472.1,
+      "stock": 100,
+      "rating": 4
+    },
+    {
+      "id": "prod-6fc88580-019",
+      "name": "Item 19",
+      "category": "electronics",
+      "price": 495.55,
+      "stock": 105,
+      "rating": 5
+    },
+    {
+      "id": "prod-6fc88580-020",
+      "name": "Item 20",
+      "category": "books",
+      "price": 519.0,
+      "stock": 110,
+      "rating": 1
+    },
+    {
+      "id": "prod-6fc88580-021",
+      "name": "Item 21",
+      "category": "sports",
+      "price": 542.45,
+      "stock": 115,
+      "rating": 2
+    }
+  ],
+  "aggregations": {
+    "home": {
+      "count": 2,
+      "inventoryValue": 13046.01
+    }
+  }
+}
